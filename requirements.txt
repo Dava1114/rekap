@@ -1,0 +1,10 @@
+# Paket Python untuk rekap_bank.py  (pasang sekali: pip install -r requirements.txt)
+pdfplumber
+openpyxl
+# --- hanya diperlukan untuk PDF berupa FOTO/SCAN (OCR) ---
+numpy
+opencv-python-headless
+pytesseract
+pypdfium2
+# Selain itu, untuk PDF foto perlu program Tesseract-OCR terpasang di Windows:
+#   https://github.com/UB-Mannheim/tesseract/wiki   (lokasi bawaan: C:\Program Files\Tesseract-OCR)
